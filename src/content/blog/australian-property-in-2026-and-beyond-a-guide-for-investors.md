@@ -38,7 +38,6 @@ What it means: plan for rates to stay high through 2027. Treat any cut as a bonu
 
 The 2026 Federal Budget changed the rules for investors. The law received royal assent on 26 June 2026.
 
-
 | Change | What it means |
 | ------------------ | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | Negative gearing | From 1 July 2027, it only applies to new builds. Established properties bought after 7:30pm AEST on 12 May 2026 can only offset losses against residential property income. |
@@ -46,8 +45,7 @@ The 2026 Federal Budget changed the rules for investors. The law received royal 
 | Existing investors | Properties held before Budget night keep negative gearing. The new CGT rules still apply to their gains after 1 July 2027. |
 | New builds | Keep negative gearing and can choose either the old 50% discount or indexation. |
 
-
-What it means: the after-tax case now differs between new and established stock. The same property, at the same rent, can leave two investors with very different cash flow. Get advice from your accountant before you buy.
+What it means: the after-tax case now differs between new and established stock. The same property, at the same rent, can leave two investors with very different cash flow. Get advice from your accountant before you buy. y**ou can also refer to this article from landmark on CGT reform**- [click here](https://www.landmark-valuations.com.au/blog/cgt-reform-2027-impact-by-capital-city) 
 
 ### 3. Supply versus population
 
@@ -116,7 +114,6 @@ Regional property works best as part of a mix. It can add yield and balance to a
 
 Commercial property pays more income. Residential property is easier to buy, finance and re-let. Neither is better. They do different jobs in a portfolio.
 
-
 | Factor | Residential | Commercial |
 | -------------------- | --------------------------------------------------------- | --------------------------------------------------------------------------------- |
 | Typical yield (2026) | About 3.8% gross across the capitals; 4%+ in many regions | Average cap rates: industrial 5.4%, retail 5.7%, office 6.2% |
@@ -126,7 +123,6 @@ Commercial property pays more income. Residential property is easier to buy, fin
 | Finance | Higher loan-to-value ratios, more lenders | Bigger deposits and tighter lending terms are common |
 | Value driver | Land, scarcity, owner-occupier demand | Lease quality, tenant strength and yield |
 | Tax from 1 July 2027 | Negative gearing limited to new builds for new purchases | Negative gearing limit does not apply; CGT changes are broader |
-
 
 ### Where commercial stands in 2026
 
@@ -168,7 +164,7 @@ This article is general information only. It is not financial, tax or legal advi
 - [Savings.com.au: RBA lifts cash rate to 4.85%](https://www.savings.com.au/news/rba-lifts-cash-rate-to-4-85)
 - [Market Index: RBA hikes to 4.85%, split vote](https://www.marketindex.com.au/news/rba-hikes-interest-rate-to-4-85-but-a-split-vote-hints-the-end-may-be-near)
 - [Budget.gov.au: Negative gearing and CGT reform factsheet](https://budget.gov.au/content/factsheets/download/tax-explainers-negative-gearing-capital-gains-tax.pdf)
-- [King & Wood Mallesons: A new era of negative gearing](https://www.mallesons.com/au/en/insights/latest-thinking/gearing-up-for-a-new-era-of-negative-gearing-what-investors-need-to-know-now)
+- [King &amp; Wood Mallesons: A new era of negative gearing](https://www.mallesons.com/au/en/insights/latest-thinking/gearing-up-for-a-new-era-of-negative-gearing-what-investors-need-to-know-now)
 - [Property Update: Domain FY27 forecast](https://propertyupdate.com.au/australias-investor-market-is-heating-up-but-some-states-are-turning-up-the-heat-faster-than-others)
 - [Australian Property Experts: Capital and regional market data, Oct 2026](https://australianpropertyexperts.com.au/property-market-data/)
 - [OpenAgent: National property market update, Oct 2026](https://www.openagent.com.au/news/national-property-market-update-october-2026)
@@ -185,4 +181,3 @@ This article is general information only. It is not financial, tax or legal advi
 - [Elite Agent: Commercial sales jump, rate hikes threaten recovery](https://eliteagent.com/australia-commercial-property-outlook-sales-up-rate-hikes-loom/)
 - [Elite Agent: Brisbane tops commercial yields](https://eliteagent.com/brisbane-tops-commercial-yields-as-most-markets-see-declines/)
 - [ANZ: Commercial property update Q3 2026](https://www.anz.com.au/business/business-hub/resources/industry-insights/commercial-property-update-q3-2026/)
-
