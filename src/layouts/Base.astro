@@ -127,7 +127,7 @@ const isDefaultImage = image === '/assets/og-image.png';
             <a class="nav__social-link" href="https://www.instagram.com/brikfolio" target="_blank" rel="noopener" aria-label="Brikfolio on Instagram (@brikfolio)"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="0.6" fill="currentColor" stroke="none"/></svg></a>
           </span>
           <a class="nav__login" href="https://brikfolio.app/login">Login</a>
-          <a class="btn btn--nav" href="https://brikfolio.app/joinwishlist" data-cta="nav">Join waitlist</a>
+          <a class="btn btn--nav" href="https://brikfolio.app/signup" data-cta="nav">Sign up</a>
           <button class="nav__burger" type="button" aria-expanded="false" aria-controls="nav-menu" aria-label="Menu">
             <span class="nav__burger-bar" aria-hidden="true"></span>
             <span class="nav__burger-bar" aria-hidden="true"></span>
@@ -188,14 +188,14 @@ const isDefaultImage = image === '/assets/og-image.png';
       })();
     </script>
 
-    <!-- CTA tracking: one GA4 + Meta event per waitlist click, tagged with where it was clicked -->
+    <!-- CTA tracking: one GA4 + Meta event per sign-up click, tagged with where it was clicked -->
     <script is:inline>
       document.addEventListener('click', function (e) {
         var a = e.target.closest && e.target.closest('a[data-cta]');
         if (!a) return;
         var where = a.getAttribute('data-cta');
         if (window.gtag) gtag('event', 'generate_lead', { cta_location: where, transport_type: 'beacon' });
-        if (window.fbq) fbq('track', 'Lead', { content_name: 'waitlist', content_category: where });
+        if (window.fbq) fbq('track', 'Lead', { content_name: 'signup', content_category: where });
       });
     </script>
   </body>

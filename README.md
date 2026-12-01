@@ -81,8 +81,8 @@ The custom domain is `brikfolio.com.au` (DNS on Route 53, pointing at GitHub Pag
   Google requires them to match.
 - GA4 and Meta Pixel queue their calls at once but fetch their scripts only after the page
   `load` event, so they never slow first paint. Visitors who leave within ~2 s may not be counted.
-- Every waitlist link has a `data-cta` attribute. A click sends GA4 `generate_lead` and
-  Meta `Lead`, tagged with that value (`nav`, `hero`, `pricing_pro`, `blog`, …). New waitlist
+- Every sign-up link has a `data-cta` attribute. A click sends GA4 `generate_lead` and
+  Meta `Lead`, tagged with that value (`nav`, `hero`, `pricing_yearly`, `blog`, …). New sign-up
   links need a `data-cta` too.
 - Check after changes: https://search.google.com/test/rich-results and
   https://developers.facebook.com/tools/debug/ (also forces Facebook/LinkedIn to refresh the card).

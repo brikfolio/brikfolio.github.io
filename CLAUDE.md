@@ -57,6 +57,7 @@ has deployed, then send the changed URLs (Claude SEO plugin):
   Unbuilt ones (decision prompts, live rate tracking, reminders, tax/CGT planning, PM sync,
   adviser sharing = in testing) appear only as "Coming later" on `/features/`, in pricing notes and
   in `llms.txt`. Never market Buy/Hold/Sell advice.
-- **Open from the 2026-11-09 critique (not done):** stat sources, stale "Early access opens in
-  2026" line, "MOST POPULAR" badge, 10px badge text, page `<title>`/meta still say "The AI
+- **Founding offer ends 2027-03-31** (brain note:17; the date may move). Then remove both founding cards
+  and update the Offers, FAQ, `llms.txt` and PRODUCT.md to $149/year and $20/month.
+- **Open from the 2026-11-09 critique (not done):** stat sources, page `<title>`/meta still say "The AI
   operating system for property investors".

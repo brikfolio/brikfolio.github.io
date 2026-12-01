@@ -1,6 +1,6 @@
 # Brikfolio
 
-> Brikfolio is a property portfolio platform for Australian property investors. It brings properties, loans, rent, expenses and documents into one place, shows how the portfolio is doing, and lets an investor test a refinance, a rate rise or a vacancy against doing nothing before they act. Outputs are planning estimates, not financial advice. Brikfolio is in pre-launch; early access opens in 2026 through a waitlist.
+> Brikfolio is a property portfolio platform for Australian property investors. It brings properties, loans, rent, expenses and documents into one place, shows how the portfolio is doing, and lets an investor test a refinance, a rate rise or a vacancy against doing nothing before they act. Outputs are planning estimates, not financial advice. Anyone can sign up; the first 30 days are free.
 
 Brikfolio is a trading name of AirAi Pty Ltd (ABN 37 680 869 845), governed by the laws of Victoria, Australia. All prices are in Australian dollars (AUD).
 
@@ -19,16 +19,20 @@ Brikfolio is a trading name of AirAi Pty Ltd (ABN 37 680 869 845), governed by t
 
 ## Pricing
 
-- Free — $0/month: up to 2 properties, basic portfolio dashboard, manual data entry.
-- Pro — $30/month billed yearly, or $50/month billed monthly: unlimited properties, auto-create from documents, statement import, full cash-flow dashboard, scenario modelling, document vault, shared access for advisors, accountants and agents (in testing).
-- Elite — $60/month billed yearly, or $100/month billed monthly: everything in Pro, plus advanced multi-property scenario modelling, AI insights on the portfolio and target suburbs (coming later), property management app sync (coming later), full property lifecycle tracking and a virtual property agent (coming later).
+Every plan has the full product. Prices include GST.
+
+- Free period: 30 days from sign-up, no card needed. If no plan is chosen after it, the account becomes read-only (see and export only).
+- Monthly: $20/month.
+- Yearly, founding price (until 31 March 2027): $99 for the first year, then $149/year.
+- 2-year lock, founding price (until 31 March 2027): $99/year for 2 years, then $149/year. Cannot be cancelled online until the year-2 payment; Terms of Use clause 9.4 lists the early exits.
+- Referred by an adviser: different terms, see Terms of Use clause 8.10.
 
 ## Links
 
 - [Home page](https://brikfolio.com.au/): product overview and pricing
 - [Features](https://brikfolio.com.au/features/): each released feature in detail, with screenshots, and what is coming later
 - [Blog](https://brikfolio.com.au/blog/): news, guides and ideas from the Brikfolio team ([RSS](https://brikfolio.com.au/blog/rss.xml))
-- [Join the waitlist](https://brikfolio.app/joinwishlist): sign up for early access
+- [Sign up](https://brikfolio.app/signup): create an account, free for 30 days
 - [Login](https://brikfolio.app/login): sign in to the Brikfolio app
 - [Facebook](https://www.facebook.com/brikfolio): @brikfolio
 - [Instagram](https://www.instagram.com/brikfolio): @brikfolio
@@ -36,6 +40,7 @@ Brikfolio is a trading name of AirAi Pty Ltd (ABN 37 680 869 845), governed by t
 ## Legal
 
 - [Terms of Use](https://brikfolio.com.au/legal/#terms)
+- [Adviser Terms of Use](https://brikfolio.com.au/legal/#adviser-terms)
 - [Privacy Policy](https://brikfolio.com.au/legal/#privacy)
 - [Cookie Policy](https://brikfolio.com.au/legal/#cookies)
 - [Security Policy Summary](https://brikfolio.com.au/legal/#security)

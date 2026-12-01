@@ -708,96 +708,45 @@ input::placeholder {
   border-color: var(--ink);
 }
 
-.plan__badge {
-  position: absolute;
-  top: -12px;
-  left: 30px;
-  font-family: var(--font-mono);
-  font-size: 10.5px;
-  letter-spacing: 0.1em;
-  font-weight: 500;
-  background: var(--accent-bright);
-  color: #0d3b36;
-  border-radius: var(--r-pill);
-  padding: 5px 12px;
+.plan__was {
+  font-size: 22px;
+  color: var(--text-subtle);
 }
 
-/* --- Billing toggle (pure CSS: radios drive the price swap) -------------- */
-/* Visually hidden but focusable; kept as siblings of .billing and .plans so
-   the :checked state can reach both via the general-sibling combinator. */
-.billing__input {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  opacity: 0;
-  pointer-events: none;
-}
-
-.billing {
-  width: fit-content;
-  margin: 28px auto 0;
-  display: flex;
-  gap: 4px;
-  padding: 4px;
-  background: rgba(253, 252, 250, 0.08);
-  border: 1px solid rgba(253, 252, 250, 0.14);
-  border-radius: var(--r-pill);
-}
-
-.billing__opt {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 9px 20px;
-  border-radius: var(--r-pill);
+.plan__terms {
   font-size: 14px;
-  font-weight: 600;
-  color: var(--text-on-navy);
-  white-space: nowrap;
-  cursor: pointer;
-  transition: background-color 0.15s ease, color 0.15s ease;
+  line-height: 1.5;
+  color: var(--text-on-navy-strong);
+  margin: 0;
 }
 
-.billing__opt:hover {
+.plan--featured .plan__terms {
+  color: #3c4358;
+}
+
+/* What every plan includes, under the price cards */
+.plan-all {
+  margin-top: 40px;
+  color: var(--text-on-navy-strong);
+}
+
+.plan-all h3 {
+  font-size: 18px;
   color: var(--paper);
+  margin: 0 0 16px;
 }
 
-.billing__save {
-  font-family: var(--font-mono);
-  font-size: 10px;
-  letter-spacing: 0.06em;
-  font-weight: 500;
-  color: #0d3b36;
-  background: var(--accent-bright);
-  border-radius: var(--r-pill);
-  padding: 2px 7px;
+.plan-all .plan__features {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px 24px;
 }
 
-/* Active segment: whichever radio is checked lights its label */
-#bill-yearly:checked ~ .billing .billing__opt--yearly,
-#bill-monthly:checked ~ .billing .billing__opt--monthly {
-  background: var(--paper);
-  color: var(--navy);
-}
-
-/* Keyboard focus ring on the active-target label */
-#bill-yearly:focus-visible ~ .billing .billing__opt--yearly,
-#bill-monthly:focus-visible ~ .billing .billing__opt--monthly {
-  outline: 2px solid var(--accent-bright);
-  outline-offset: 2px;
-}
-
-/* Price swap — yearly is the default shown state; monthly hidden until picked */
-.price--monthly {
-  display: none;
-}
-
-#bill-monthly:checked ~ .plans .price--yearly {
-  display: none;
-}
-
-#bill-monthly:checked ~ .plans .price--monthly {
-  display: inline;
+.plan-all p {
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 24px 0 0;
+  max-width: 68ch;
 }
 
 /* --- Final CTA ----------------------------------------------------------- */
@@ -1086,6 +1035,58 @@ input::placeholder {
   margin-top: 12px;
   font-size: 15.5px;
   line-height: 1.7;
+}
+
+.legal-doc__version {
+  color: var(--text-muted);
+}
+
+.legal-doc .legal-sub {
+  margin-top: 6px;
+  padding-left: 28px;
+}
+
+/* "The short version" box at the top of an agreement */
+.legal-short {
+  margin-top: 24px;
+  padding: 20px 24px;
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  background: var(--white);
+}
+
+.legal-short h3 {
+  margin: 0;
+}
+
+.legal-short ul {
+  margin: 12px 0 0;
+  padding-left: 20px;
+  display: grid;
+  gap: 6px;
+  font-size: 15.5px;
+  line-height: 1.6;
+}
+
+.legal-table {
+  margin-top: 16px;
+  overflow-x: auto;
+}
+
+.legal-table table {
+  width: 100%;
+  min-width: 520px;
+  border-collapse: collapse;
+  font-size: 14.5px;
+  line-height: 1.5;
+}
+
+.legal-table th,
+.legal-table td {
+  padding: 10px 12px;
+  border: 1px solid var(--line);
+  text-align: left;
+  vertical-align: top;
 }
 
 .legal-doc a,

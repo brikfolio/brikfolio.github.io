@@ -15,7 +15,7 @@ acting on it.
 ## Product Purpose
 Brikfolio puts properties, loans, rent, expenses and documents in one place, shows how the
 portfolio is doing, and lets the investor test a refinance, a rate rise or a vacancy against doing
-nothing. Success for the website: a visitor understands that in seconds and joins the waitlist.
+nothing. Success for the website: a visitor understands that in seconds and signs up.
 
 ## Positioning
 Every scenario is measured against "doing nothing", recomputed from the investor's own data, with
@@ -32,9 +32,9 @@ Brikfolio hands the accountant a tax pack per property and financial year (CSV, 
 - Not built (show only as "Coming later"): decision prompts, live rate tracking, reminders,
   tax/CGT planning, PM sync, adviser sharing (in testing).
 - Never market Buy/Hold/Sell advice. Not financial advice.
-- Pre-launch: waitlist at https://brikfolio.app/joinwishlist. Login at https://brikfolio.app/login.
-- Pricing (AUD): Free (2 properties), Pro $30/mo yearly or $50 monthly, Elite $60/mo yearly or
-  $100 monthly.
+- Public sign-up (since 2026-12-01): https://brikfolio.app/signup. Login at https://brikfolio.app/login.
+- Pricing (AUD incl. GST): 30 days free, no card, then read-only if unpaid. $20/mo; or, until
+  2027-03-31, $99 first year or $99/yr on a 2-year lock, then $149/yr. Elite is not offered.
 - Site: hand-written static HTML/CSS in `public/` plus an Astro blog; deployed by GitHub Actions to
   GitHub Pages. Analytics: GA4 + Meta Pixel with `data-cta` lead events.
 

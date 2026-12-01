@@ -1563,13 +1563,13 @@
   font-size: clamp(30px, 3.6vw, 46px);
 }
 
-.b-pricing .billing {
-  margin-left: 0;
+.b-pricing .plan__terms a,
+.b-pricing .plan-all a {
+  text-decoration: underline;
 }
 
-.b-pricing .billing__save {
-  font-size: 11px;
-  text-transform: uppercase;
+.b-pricing .section-head p {
+  color: var(--text-on-navy-strong);
 }
 
 .b-pricing .plan--featured {

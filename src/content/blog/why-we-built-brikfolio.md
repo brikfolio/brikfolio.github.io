@@ -54,9 +54,9 @@ We built it for Australian investors first: Australian dollars, financial years,
 
 **Come and try it**
 
-Brikfolio is opening by invitation, a small group at a time. If you own one or more investment properties and you are tired of guessing, we would love to have you.
+Brikfolio is now open to everyone, and the first 30 days are free. If you own one or more investment properties and you are tired of guessing, we would love to have you.
 
-**Join the waitlist at [brikfolio.com.au](http://brikfolio.com.au).**
+**Sign up at [brikfolio.app/signup](https://brikfolio.app/signup).**
 
 In the next few posts we will dig into the questions investors ask us most, starting with what this year's rate rises mean for your cash flow.
 
