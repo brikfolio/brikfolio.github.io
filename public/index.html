@@ -122,7 +122,8 @@
           "Property 360 record for each property",
           "Document import: settlement statements, property-manager statements, depreciation schedules and tenancy contracts, reviewed line by line",
           "Tax pack per property and financial year, exportable as CSV or JSON",
-          "Data health worklist of missing items"
+          "Data health worklist of missing items",
+          "Adviser sharing: the investor chooses what each adviser can see and change"
         ],
         "publisher": { "@id": "https://brikfolio.com.au/#organization" },
         "provider": { "@id": "https://brikfolio.com.au/#organization" },
@@ -227,7 +228,7 @@
           { "@type": "Question", "name": "Who is Brikfolio for?", "acceptedAnswer": { "@type": "Answer", "text": "Brikfolio is built for Australian residential property investors, from investors with one or two properties to those managing a multi-property portfolio across several banks and property managers." } },
           { "@type": "Question", "name": "How much does Brikfolio cost?", "acceptedAnswer": { "@type": "Answer", "text": "Brikfolio is free for 30 days, with no card needed. After that, pay $20 a month, or take a founding price until 31 March 2027: $99 for the first year then $149 a year, or a 2-year lock at $99 a year then $149 a year. Prices are in Australian dollars and include GST. If you do not choose a plan, your account becomes read-only." } },
           { "@type": "Question", "name": "When can I start using Brikfolio?", "acceptedAnswer": { "@type": "Answer", "text": "Now. Sign up at brikfolio.app/signup with your email or your Google account. You do not need an invitation." } },
-          { "@type": "Question", "name": "Can I share my portfolio with my accountant or advisor?", "acceptedAnswer": { "@type": "Answer", "text": "Adviser sharing is in testing now. When it launches, you will be able to invite your accountant, broker or adviser and choose what each one can see. Today you can download a tax pack or a scenario PDF to send them." } },
+          { "@type": "Question", "name": "Can I share my portfolio with my accountant or advisor?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Invite your accountant, mortgage broker, financial adviser or real estate agent, and choose what each one can see and change. You can remove them at any time. You can also download a tax pack or a scenario PDF to send them." } },
           { "@type": "Question", "name": "How is my data protected?", "acceptedAnswer": { "@type": "Answer", "text": "Brikfolio uses safeguards including encrypted transmission, access controls, role-based permissions, audit logs, backups and security monitoring. See the Security Policy Summary at brikfolio.com.au/legal/#security." } },
           { "@type": "Question", "name": "Is Brikfolio financial advice?", "acceptedAnswer": { "@type": "Answer", "text": "No. Brikfolio provides software tools only. It does not provide financial, investment, tax, lending or legal advice. Speak to a licensed professional before you act on any decision." } },
           { "@type": "Question", "name": "Can I cancel at any time?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. You can cancel in your account settings or by emailing support@brikfolio.com.au. Cancellation takes effect at the end of your current billing period. The exception is the 2-year lock: you cannot cancel it online until the year-2 payment. Clause 9.4 of the Terms of Use lists the early exits." } }
@@ -713,7 +714,7 @@
           </div>
         </div>
 
-        <p class="b-later">Coming later: adviser sharing (in testing now), decision prompts, live rate tracking and
+        <p class="b-later">Coming later: decision prompts, live rate tracking and
           reminders. <a href="features/#coming-later">See what is planned</a></p>
       </div>
     </section>
@@ -767,9 +768,40 @@
             <li>Scenario Studio</li>
             <li>Tax pack for each financial year</li>
             <li>Data health worklist</li>
-            <li>Share access with your adviser <span class="plan__note">(in testing)</span></li>
+            <li>Share access with your adviser</li>
           </ul>
           <p>Prices are in Australian dollars and include GST. If you do not choose a plan after 30 days, your account becomes read-only: you can still see and export your data. If an adviser referred you, different terms apply: see <a href="legal/#terms">clause 8.10 of the Terms</a>.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ADVISERS: what each adviser type starts with (Adviser Terms, Schedule 1) -->
+    <section id="advisers" class="section b-advisers" aria-labelledby="advisers-title">
+      <div class="container b-advisers__grid">
+        <div>
+          <h2 class="b-h2" id="advisers-title">For advisers: work from your client’s real numbers</h2>
+          <p class="b-advisers__lede">For accountants, mortgage brokers, financial advisers and real estate agents. Set up a
+            client’s portfolio, with their permission, or accept a client’s invite. An adviser account is free.</p>
+          <ul class="b-panel__list">
+            <li>Your client decides what you see and change, and can remove you at any time.</li>
+            <li>You confirm every edit before it is saved.</li>
+            <li>We check every adviser before they can use Brikfolio.</li>
+          </ul>
+          <div class="b-advisers__cta">
+            <a class="btn btn--primary" href="https://brikfolio.app/advisers/join" data-cta="adviser">Join as an adviser</a>
+            <a class="b-link" href="legal/#adviser-terms">Adviser Terms</a>
+          </div>
+        </div>
+        <div class="b-sheet b-advisers__sheet">
+          <div class="b-sheet__tab">Clients · Shared areas</div>
+          <p class="b-mock__title">What each adviser can see to start with</p>
+          <dl class="b-areas">
+            <div><dt>Accountant</dt><dd>Overview, properties, loans, valuations, finance, tax, documents, owners</dd></div>
+            <div><dt>Mortgage broker</dt><dd>Overview, properties, loans, valuations, finance, documents, owners, scenarios</dd></div>
+            <div><dt>Financial adviser</dt><dd>Overview, properties, loans, valuations, tenancy, finance, documents, scenarios</dd></div>
+            <div><dt>Real estate agent</dt><dd>Properties, valuations, tenancy</dd></div>
+          </dl>
+          <p class="b-areas__note">The client can add or remove areas at any time.</p>
         </div>
       </div>
     </section>
@@ -797,7 +829,7 @@
           </details>
           <details class="faq__item">
             <summary>Can I share my portfolio with my accountant or advisor?</summary>
-            <p>Adviser sharing is in testing now. When it launches, you will be able to invite your accountant, broker or adviser and choose what each one can see. Today you can download a tax pack or a scenario PDF to send them.</p>
+            <p>Yes. Invite your accountant, mortgage broker, financial adviser or real estate agent, and choose what each one can see and change. You can remove them at any time. You can also download a tax pack or a scenario PDF to send them.</p>
           </details>
           <details class="faq__item">
             <summary>How is my data protected?</summary>
@@ -863,6 +895,7 @@
       </div>
       <nav class="footer__legal" aria-label="Footer">
         <a href="blog/">Blog</a>
+        <a href="#advisers">For advisers</a>
         <a href="legal/#terms">Terms of Use</a>
         <a href="legal/#privacy">Privacy Policy</a>
         <a href="legal/#cookies">Cookie Policy</a>
@@ -882,7 +915,7 @@
       if (!a) return;
       var where = a.getAttribute('data-cta');
       if (window.gtag) gtag('event', 'generate_lead', { cta_location: where, transport_type: 'beacon' });
-      if (window.fbq) fbq('track', 'Lead', { content_name: 'signup', content_category: where });
+      if (window.fbq) fbq('track', 'Lead', { content_name: where === 'adviser' ? 'adviser_apply' : 'signup', content_category: where });
     });
   </script>
 

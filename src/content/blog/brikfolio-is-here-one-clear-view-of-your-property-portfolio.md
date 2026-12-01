@@ -66,7 +66,7 @@ One plan: **Brikfolio Pro**. Every plan starts with **30 days free**. All prices
 The founding offer is open until 31 March 2027.
 
 - **Founding year 1:** pay A$99 for your first year (about A$8.25 a month). After that, A$149 a year. Cancel any time.
-- **Founding 2-year lock:** pay A$99 a year for two years (about A$8.25 a month), billed yearly. After that, A$149 a year. You commit to the second year. If you need to leave early, you can do so by repaying the A$50 founding discount.
+- **Founding 2-year lock:** pay A$99 a year for two years (about A$8.25 a month), billed yearly. After that, A$149 a year. You agree to keep the plan for two years. You cannot cancel online until the year-2 payment. [Clause 9.4 of the Terms](https://brikfolio.com.au/legal/#terms) lists the early exits.
 
 If you don't subscribe after your free 30 days, your account becomes read-only. Your data stays there.
 

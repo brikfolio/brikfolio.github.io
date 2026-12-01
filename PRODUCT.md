@@ -28,9 +28,10 @@ Brikfolio hands the accountant a tax pack per property and financial year (CSV, 
 
 ## Capabilities and Constraints
 - Released: Scenario Studio (rate stress, refinance comparison, cash runway), Portfolio health,
-  Property 360, document import with line-by-line review, Tax pack, Data health.
+  Property 360, document import with line-by-line review, Tax pack, Data health, adviser sharing.
 - Not built (show only as "Coming later"): decision prompts, live rate tracking, reminders,
-  tax/CGT planning, PM sync, adviser sharing (in testing).
+  tax/CGT planning, PM sync.
+- Advisers apply at https://brikfolio.app/advisers/join (free adviser account).
 - Never market Buy/Hold/Sell advice. Not financial advice.
 - Public sign-up (since 2026-12-01): https://brikfolio.app/signup. Login at https://brikfolio.app/login.
 - Pricing (AUD incl. GST): 30 days free, no card, then read-only if unpaid. $20/mo; or, until

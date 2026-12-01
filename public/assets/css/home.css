@@ -1591,6 +1591,74 @@
   color: var(--b-sheet);
 }
 
+/* --- Advisers ------------------------------------------------------------- */
+.b-advisers {
+  background: var(--sand);
+}
+
+.b-advisers__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: 56px;
+  align-items: center;
+}
+
+.b-advisers__lede {
+  margin: 18px 0;
+  font-size: 17px;
+  line-height: 1.6;
+  color: var(--b-muted);
+}
+
+.b-advisers__cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 16px 24px;
+  margin-top: 28px;
+}
+
+.b-areas {
+  margin: 12px 0 0;
+}
+
+.b-areas > div {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 4px 16px;
+  padding: 12px 0;
+  border-top: 1px solid var(--b-sheet-line);
+  font-size: 14.5px;
+  line-height: 1.5;
+}
+
+.b-areas dt {
+  font-weight: 600;
+}
+
+.b-areas dd {
+  margin: 0;
+  color: var(--b-muted);
+}
+
+.b-areas__note {
+  margin-top: 8px;
+  font-size: 14px;
+  color: var(--b-muted);
+}
+
+@media (max-width: 960px) {
+  .b-advisers__grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .b-areas > div {
+    grid-template-columns: 1fr;
+  }
+}
+
 /* --- FAQ ------------------------------------------------------------------ */
 .faq .b-h2 {
   max-width: none;

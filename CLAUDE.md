@@ -54,8 +54,7 @@ has deployed, then send the changed URLs (Claude SEO plugin):
   remove the app nav ("Clients") and the owner-name line on the tax pack. Image `alt` text quotes the
   figures: update it when screenshots change.
 - **Feature claims rule (2026-11-09):** the site shows only features the brain marks Released.
-  Unbuilt ones (decision prompts, live rate tracking, reminders, tax/CGT planning, PM sync,
-  adviser sharing = in testing) appear only as "Coming later" on `/features/`, in pricing notes and
+  Unbuilt ones (decision prompts, live rate tracking, reminders, tax/CGT planning, PM sync) appear only as "Coming later" on `/features/`, in pricing notes and
   in `llms.txt`. Never market Buy/Hold/Sell advice.
 - **Founding offer ends 2027-03-31** (brain note:17; the date may move). Then remove both founding cards
   and update the Offers, FAQ, `llms.txt` and PRODUCT.md to $149/year and $20/month.

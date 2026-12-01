@@ -12,10 +12,11 @@ Brikfolio is a trading name of AirAi Pty Ltd (ABN 37 680 869 845), governed by t
 - Document import: reads settlement statements, property-manager statements, depreciation schedules and tenancy contracts; the investor reviews every line before it is saved. Bank CSV imports match to transactions.
 - Tax pack: per property and financial year, rental income, deductible expenses, estimated loan interest and depreciation, with an estimated rental result. Print or export as CSV or JSON.
 - Data health: a worklist of missing items per property, each linked to its fix.
+- Adviser sharing: an investor invites an accountant, mortgage broker, financial adviser or real estate agent, and chooses what each can see and change. Advisers apply, are checked, and use Brikfolio free.
 
 ## Coming later (not in the product yet)
 
-- Adviser sharing (in testing), decision prompts, live rate tracking, reminders, tax and CGT planning, property manager sync.
+- Decision prompts, live rate tracking, reminders, tax and CGT planning, property manager sync.
 
 ## Pricing
 
@@ -33,6 +34,7 @@ Every plan has the full product. Prices include GST.
 - [Features](https://brikfolio.com.au/features/): each released feature in detail, with screenshots, and what is coming later
 - [Blog](https://brikfolio.com.au/blog/): news, guides and ideas from the Brikfolio team ([RSS](https://brikfolio.com.au/blog/rss.xml))
 - [Sign up](https://brikfolio.app/signup): create an account, free for 30 days
+- [Join as an adviser](https://brikfolio.app/advisers/join): apply for a free adviser account
 - [Login](https://brikfolio.app/login): sign in to the Brikfolio app
 - [Facebook](https://www.facebook.com/brikfolio): @brikfolio
 - [Instagram](https://www.instagram.com/brikfolio): @brikfolio
