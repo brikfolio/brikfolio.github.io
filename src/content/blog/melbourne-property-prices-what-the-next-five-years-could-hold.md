@@ -71,6 +71,8 @@ Forecasters broadly agree on the shape. Prices keep falling into mid-2027, then 
 
 Nobody publishes a credible five-year forecast for Melbourne. So instead of a single number, here are three illustrative paths built from the forecasts above. They are scenarios to plan around, not predictions.
 
+![image.png](/images/blog/image-1.png)
+
 - **Central path:** prices bottom in mid-2027 and end the year about 1% higher. Then they rise 3.5% in 2028, as rate cuts flow through, and 3% a year after that. That is faster than Melbourne's last decade (about 1.8% a year) but slower than a typical boom.
 - **Downside path:** rates stay high for longer and unemployment rises further. Prices fall another 5% in 2027, go flat in 2028, and grow 2% a year after that. Values are back to today's level by 2031.
 - **Upside path:** rates fall sooner and Victoria's tax pledges become law. Prices recover from 2027 and grow 5% a year from 2029.
