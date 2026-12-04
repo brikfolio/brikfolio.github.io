@@ -8,7 +8,7 @@ date: 2026-12-04
 author: Brikfolio - Ravi
 cover: /images/blog/brikfolio-blog-melbourne-outlook-16x9.png
 cover_alt: melbourne market
-draft: true
+draft: false
 ---
 **The short answer:** Melbourne is in a price downturn that most forecasters expect to bottom in mid to late 2027. After that, the consensus is a slow recovery, not a boom. For investors, 2027 may be a better time to buy than the last few years. But only if you can carry the property at today's high rates for two or more years, and only if your numbers still work under the new tax rules.
 
