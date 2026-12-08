@@ -32,6 +32,7 @@ Every plan has the full product. Prices include GST.
 
 - [Home page](https://brikfolio.com.au/): product overview and pricing
 - [Features](https://brikfolio.com.au/features/): each released feature in detail, with screenshots, and what is coming later
+- [About](https://brikfolio.com.au/about/): why Brikfolio exists, the founder's note, the team and what we believe
 - [Blog](https://brikfolio.com.au/blog/): news, guides and ideas from the Brikfolio team ([RSS](https://brikfolio.com.au/blog/rss.xml))
 - [Sign up](https://brikfolio.app/signup): create an account, free for 30 days
 - [Join as an adviser](https://brikfolio.app/advisers/join): apply for a free adviser account

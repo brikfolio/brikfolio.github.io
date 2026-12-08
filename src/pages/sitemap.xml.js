@@ -5,6 +5,7 @@ const STATIC_PAGES = [
   { path: '/', lastmod: '2026-11-09' },
   { path: '/legal/', lastmod: '2026-11-09' },
   { path: '/features/', lastmod: '2026-11-09' }, // src/pages/features/index.astro
+  { path: '/about/', lastmod: '2026-12-08' }, // src/pages/about/index.astro
 ];
 
 export async function GET() {

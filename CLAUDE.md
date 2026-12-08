@@ -60,3 +60,6 @@ has deployed, then send the changed URLs (Claude SEO plugin):
   and update the Offers, FAQ, `llms.txt` and PRODUCT.md to $149/year and $20/month.
 - **Open from the 2026-11-09 critique (not done):** stat sources, page `<title>`/meta still say "The AI
   operating system for property investors".
+- **About page (`src/pages/about/index.astro`, added 2026-12-08)** comes from the "About us / Our story"
+  Claude Doc draft. The owner confirmed the founder's name, Ravi Jain (2026-12-08). Next: `Person`
+  schema for the founder (see the GEO item above), once the background and LinkedIn arrive.

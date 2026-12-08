@@ -1,0 +1,254 @@
+---
+import Base from '../../layouts/Base.astro';
+import { absolute } from '../../lib/posts';
+
+// Copy from the "About us / Our story" draft (Claude Docs, 29 Nov 2026), edited to plain
+// English and to what is true today: open sign-up since 1 Dec 2026, released features only,
+// data promises only as the Terms of Use state them (clauses 2 and 6.3).
+// The founder's name and the "14 years" come from the draft: confirm before each change.
+
+const scattered = [
+  { what: 'Loan balance and rate', where: 'with the bank' },
+  { what: 'Rent and fees', where: 'property manager' },
+  { what: 'Settlement statement', where: 'a PDF in your inbox' },
+  { what: 'Your broker’s numbers', where: 'one set' },
+  { what: 'Your accountant’s numbers', where: 'another set' },
+];
+
+const team = [
+  { area: 'AI technology', body: 'so Brikfolio can read your documents and do the heavy lifting.' },
+  { area: 'Property investment', body: 'so we solve the problems investors really face.' },
+  { area: 'Finance', body: 'so loans, cash flow and scenarios are handled with care.' },
+  { area: 'Accounting', body: 'so the numbers stand up at tax time.' },
+];
+
+const does = [
+  { name: 'See your portfolio at a glance.', body: 'Value, equity, debt and cash flow for the year you pick.', href: '/features/#portfolio-health' },
+  { name: 'Keep one record per property.', body: 'Upload a settlement statement and Brikfolio reads it. You check every line before it is saved.', href: '/features/#property-360' },
+  { name: 'Test a decision before you make it.', body: 'Try a rate rise, a refinance or a vacancy in Scenario Studio, and compare it with doing nothing.', href: '/features/#scenario-studio' },
+  { name: 'Hand your accountant a tax pack.', body: 'Income, expenses, estimated loan interest and depreciation, per property and financial year.', href: '/features/#tax-pack' },
+  { name: 'Share with your advisers.', body: 'Invite your accountant or broker, and choose what each one can see and change.', href: '/#advisers' },
+];
+
+const beliefs = [
+  { title: 'Every number has a source.', body: 'You can always ask “where did this come from?” and get an answer.' },
+  { title: '“Not recorded” beats a wrong number.', body: 'If we do not have a figure, we say so. We never fill the gap with a confident $0. Estimates are always labelled.' },
+  { title: 'Machines report. People decide.', body: 'Brikfolio reads documents and does the sums. You confirm what goes in, and you make the calls.' },
+  { title: 'We work alongside your experts.', body: 'Brikfolio does not replace your accountant, broker or adviser. It keeps your portfolio in one place, so you can share what you choose with the people you already trust.' },
+  { title: 'Accuracy comes first.', body: 'When a simpler number and a correct number disagree, we show the correct one. Tax and finance rules are settled by an external accountant, not by our engineers.' },
+];
+
+const title = 'About Brikfolio | Built by an investor, for investors';
+const description =
+  'Why Brikfolio exists, who builds it and how it treats your numbers. A property portfolio platform for Australian investors, built by a property investor.';
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'AboutPage',
+      '@id': absolute('/about/#webpage'),
+      url: absolute('/about/'),
+      name: title,
+      description,
+      inLanguage: 'en-AU',
+      isPartOf: { '@id': absolute('/#website') },
+      about: { '@id': absolute('/#organization') },
+      publisher: { '@id': absolute('/#organization') },
+      breadcrumb: { '@id': absolute('/about/#breadcrumb') },
+    },
+    {
+      '@type': 'BreadcrumbList',
+      '@id': absolute('/about/#breadcrumb'),
+      itemListElement: [
+        { '@type': 'ListItem', position: 1, name: 'Home', item: absolute('/') },
+        { '@type': 'ListItem', position: 2, name: 'About', item: absolute('/about/') },
+      ],
+    },
+  ],
+};
+---
+
+<Base title={title} description={description} path="/about/" jsonLd={jsonLd}>
+  <Fragment slot="styles">
+    <link rel="preload" href="/assets/fonts/albert-sans-600-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/assets/css/home.css" />
+    <link rel="stylesheet" href="/assets/css/about.css" />
+  </Fragment>
+
+  <!-- COVER: the story starts with the loose papers; the stamp files them -->
+  <header class="f-head a-head">
+    <div class="container f-head__grid">
+      <div>
+        <h1>Built by a property investor, for property investors</h1>
+        <p class="f-head__lede">
+          Brikfolio puts your properties, loans, rent, costs and documents in one place. Every number shows where it
+          came from. This page says why we built it, who builds it and how we work.
+        </p>
+        <div class="a-head__actions">
+          <a class="b-btn" href="https://brikfolio.app/signup" data-cta="about-hero">Sign up free</a>
+          <a class="b-link b-link--on-board" href="/features/">See what it does</a>
+        </div>
+      </div>
+      <div class="f-file">
+        <div class="f-file__back" aria-hidden="true"></div>
+        <div class="b-sheet a-scatter">
+          <div class="b-sheet__tab">Before Brikfolio · where it all lives</div>
+          <ul class="a-scatter__list">
+            {scattered.map((s) => (
+              <li><span class="f-doc">{s.what}</span><span class="f-mark">{s.where}</span></li>
+            ))}
+            <li><span class="f-doc">Your own spreadsheet</span><span class="b-tag">rebuilt every tax time</span></li>
+          </ul>
+          <div class="b-stamp a-scatter__stamp" aria-hidden="true"><span>Filed</span><small>in one place</small></div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- WHY: plain reading column -->
+  <section class="a-sec a-why" aria-labelledby="why-title">
+    <div class="container a-read">
+      <h2 id="why-title">Why we started</h2>
+      <p class="a-lead">Owning investment property should feel like progress. For most investors, it feels like paperwork.</p>
+      <p>
+        Your loan sits with the bank. Your rent statements come from the property manager. Your settlement papers are a
+        PDF somewhere in your inbox. Your broker has one set of numbers. Your accountant asks for another.
+      </p>
+      <p>So you build a spreadsheet. Then you rebuild it every tax time.</p>
+      <p>
+        With the facts spread across inboxes, folders and advisers, most decisions rest on tips, habit or gut feel.
+        Often you only see a mistake a year later, at tax time, when it is too late to fix.
+      </p>
+      <p>
+        Property is a long-term plan. A long-term plan means testing what could change: rates, rent, a vacancy. That
+        takes time, and it is hard to do on your own without a finance background.
+      </p>
+      <p>We looked for a better way and could not find one. So we built it.</p>
+    </div>
+  </section>
+
+  <!-- FOUNDER: a signed letter, filed as a sheet on the sand desk -->
+  <section class="a-sec a-letter-sec" aria-labelledby="founder-title">
+    <div class="container">
+      <article class="b-sheet a-letter">
+        <div class="b-sheet__tab">A note from our founder</div>
+        <h2 id="founder-title" class="b-sr">A note from our founder</h2>
+        <p>I have been a property investor for 14 years. In that time I have faced most of the challenges of building a portfolio.</p>
+        <p>The market keeps shifting. Interest rates, economic signals and the money side of investing are harder to read than ever.</p>
+        <p>I wanted to manage my portfolio on data and facts. Not on bits of advice from Facebook groups and online forums.</p>
+        <p>And like most investors, I am busy. Finding the time to sort through the chaos is hard.</p>
+        <p>That is why Brikfolio is built by an investor, for investors. It is here to serve you.</p>
+        <p>I am not doing it alone. Our founding team at AirAi brings together experts in AI technology, property investment, finance and accounting.</p>
+        <p>Our aim is simple. Help investors own their data, and the decisions they make from it, so they can plan for the long term with confidence.</p>
+        <p class="a-letter__sign">Ravi Jain<span>Founder, Brikfolio</span></p>
+      </article>
+    </div>
+  </section>
+
+  <!-- TEAM: on the board -->
+  <section class="a-sec f-sec--board a-team" aria-labelledby="team-title">
+    <div class="container f-sec__grid">
+      <div class="f-sec__text">
+        <h2 id="team-title">The team behind Brikfolio</h2>
+        <p class="f-lede">
+          Brikfolio is built by the founding team at AirAi Pty Ltd. We bring four kinds of know-how to one product, so it
+          is practical, accurate and easy to use.
+        </p>
+      </div>
+      <div class="b-sheet a-team__sheet">
+        <div class="b-sheet__tab">Founding team · AirAi</div>
+        <dl class="a-team__list">
+          {team.map((t) => (
+            <div><dt>{t.area}</dt><dd>{t.body}</dd></div>
+          ))}
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHAT IT DOES: short, each line links to the proof -->
+  <section class="a-sec" aria-labelledby="does-title">
+    <div class="container f-sec__grid a-does">
+      <div class="f-sec__text">
+        <h2 id="does-title">What Brikfolio does today</h2>
+        <p class="f-lede">
+          Each property gets one record, the Property 360. It answers the questions investors ask most. What is it worth?
+          How much do I owe? What is my yield? Who owns it? Where are the documents?
+        </p>
+        <p class="a-more"><a class="b-link" href="/features/">See every feature, with demo data</a></p>
+      </div>
+      <ul class="a-does__list">
+        {does.map((d) => (
+          <li><a href={d.href}><strong>{d.name}</strong> <span>{d.body}</span></a></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- BELIEFS -->
+  <section class="a-sec a-beliefs" aria-labelledby="beliefs-title">
+    <div class="container">
+      <h2 class="b-h2" id="beliefs-title">What we believe</h2>
+      <ul class="a-beliefs__list">
+        {beliefs.map((b) => (
+          <li><h3>{b.title}</h3><p>{b.body}</p></li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- DATA + AUSTRALIA -->
+  <section class="a-sec" aria-label="Your data and Australian investing">
+    <div class="container a-pair">
+      <div>
+        <h2 id="data-title">Your data stays yours</h2>
+        <p class="f-lede">Your portfolio is personal. We treat it that way.</p>
+        <ul class="b-panel__list f-list">
+          <li>You own your data. We use it to run Brikfolio for you.</li>
+          <li>We do not sell your personal information.</li>
+          <li>We do not let our AI provider train its models on your documents.</li>
+          <li>You choose which advisers can see your portfolio, and what each one can change.</li>
+        </ul>
+        <p class="a-more">Read our <a class="b-link" href="/legal/#privacy">Privacy Policy</a> and <a class="b-link" href="/legal/#security">Security summary</a>.</p>
+      </div>
+      <div>
+        <h2 id="au-title">Built for Australian investors</h2>
+        <p class="f-lede">
+          Brikfolio is made for the way property investing works here. Australian dollars and states. Australian
+          financial years. GST, land tax, and Division 40 and 43 depreciation.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- TODAY -->
+  <section class="a-sec a-today" aria-labelledby="today-title">
+    <div class="container a-read">
+      <h2 id="today-title">Where we are today</h2>
+      <p>
+        Brikfolio is new. It opened to everyone on 1 December 2026. Anyone can sign up and use it free for 30 days, with
+        no card needed.
+      </p>
+      <p>
+        We only say a feature exists when it is in the app. What is planned is marked as <a class="b-link" href="/features/#coming-later">coming later</a>,
+        and plans can change.
+      </p>
+    </div>
+  </section>
+
+  <!-- CLOSE -->
+  <section class="b-close">
+    <div class="container b-close__inner">
+      <img class="brand-mark b-close__mark" src="/assets/logo-mark.svg" alt="" width="332" height="355" />
+      <h2>Put your whole portfolio in one file</h2>
+      <p>Sign up and use Brikfolio free for 30 days. No card needed.</p>
+      <a class="b-btn" href="https://brikfolio.app/signup" data-cta="about">Sign up</a>
+      <p class="a-fine">
+        Brikfolio provides planning estimates and general information only. It is not financial, tax or credit advice,
+        and it is not a lender approval or a borrowing-capacity assessment. Talk to your accountant, broker or licensed
+        adviser before you make a decision.
+      </p>
+    </div>
+  </section>
+</Base>
